@@ -66,7 +66,7 @@
             <p class="description" id="txt-hero-desc">A sleek, minimalist, and multilingual friends and teammates bot for Discord.</p>
 
             <div class="btn-container">
-                <a class="btn btn-primary" id="txt-invite-btn" href="https://discord.com/oauth2/authorize?client_id=1517937739688054856&permissions=8&integration_type=0&scope=bot+applications.commands" target="_blank" rel="noopener noreferrer">Invite Bot</a>
+                <a class="btn btn-primary" id="txt-invite-btn" href="https://discord.com/oauth2/authorize?client_id=1517937739688054856&scope=bot%20applications.commands&permissions=0" target="_blank" rel="noopener noreferrer">Invite Bot</a>
                 <a class="btn btn-secondary" id="txt-support-btn" href="https://discord.gg/vvkeV3bvt" target="_blank" rel="noopener noreferrer">Support Server</a>
             </div>
         </div>
@@ -179,6 +179,102 @@
                 <div class="set-btn">🌐 Change Language</div>
             </div>
         </div>
+
+        <!-- 5. TEAM -->
+        <div class="command-row" data-aos="fade-right" data-aos-duration="1000">
+            <div class="command-text">
+                <div class="command-name">5. /team</div>
+                <p class="command-desc" id="txt-cmd-team-desc">Post a looking-for-group request or recruit a team: pick the game, number of spots and time. Players join with one button, and when the team is full Cosmo creates a private voice channel and invites everyone by DM. Available on servers where it has been enabled.</p>
+            </div>
+            <div class="command-visual">
+                <div class="discord-embed" style="border-left-color: #f39c12;">
+                    <div class="embed-title">🎮 Looking for group · Valorant</div>
+                    <div class="embed-val" style="margin-bottom: 8px;">🔥 <b>Last spot open — join now!</b></div>
+                    <div class="embed-val" style="border-left: 3px solid #4e5058; padding-left: 8px; margin-bottom: 10px;">Chill ranked, mic required</div>
+                    <div class="embed-grid">
+                        <div>
+                            <div class="embed-label">👑 Host</div>
+                            <div class="embed-val">@Alex</div>
+                        </div>
+                        <div>
+                            <div class="embed-label">🕒 When</div>
+                            <div class="embed-val">21:00</div>
+                        </div>
+                        <div>
+                            <div class="embed-label">⏳ Closes</div>
+                            <div class="embed-val">in 2 hours</div>
+                        </div>
+                    </div>
+                    <div class="embed-label" style="margin-top: 6px;">👥 Spots</div>
+                    <div class="embed-val">🟩🟩⬜ <b>2/3</b> · 1 left</div>
+                    <div class="embed-label" style="margin-top: 8px;">🎯 Players</div>
+                    <div class="plays-box" style="line-height: 1.7;">1. @Mia<br>2. @Leo<br>3. ▫️ open</div>
+                </div>
+                <div class="search-buttons">
+                    <span class="s-btn" style="background-color: #248046;">✅ Join</span>
+                    <span class="s-btn" style="background-color: #4f545c;">🚪 Leave</span>
+                    <span class="s-btn" style="background-color: #da373c;">🔒 Close</span>
+                    <span class="s-btn" style="background-color: #4f545c;">⚠️ Report</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6. QUESTS -->
+        <div class="command-row reverse" data-aos="fade-left" data-aos-duration="1000">
+            <div class="command-text">
+                <div class="command-name">6. /quests</div>
+                <p class="command-desc" id="txt-cmd-quests-desc">Your daily quests, streak and badges. Every day: like profiles, view profiles and make one social action, plus a bonus quest of the day. Keep your streak alive to earn the 🔥, 🏅, 👑 and ⭐ badges.</p>
+            </div>
+            <div class="command-visual">
+                <div class="discord-embed" style="border-left-color: #f1c40f;">
+                    <div class="embed-title">🎯 Daily quests</div>
+                    <div class="embed-label" style="margin-top: 8px;">❤️ Like 5 profiles</div>
+                    <div class="embed-val" style="font-family: ui-monospace, Menlo, Consolas, monospace;"><span style="color:#57F287;">██████</span><span style="color:#4e5058;">████</span> 4/5</div>
+                    <div class="embed-label" style="margin-top: 8px;">👀 View 15 profiles</div>
+                    <div class="embed-val" style="font-family: ui-monospace, Menlo, Consolas, monospace;"><span style="color:#57F287;">██████████</span> 15/15 ✅</div>
+                    <div class="embed-label" style="margin-top: 8px;">🤝 Make 1 social action</div>
+                    <div class="embed-val" style="font-family: ui-monospace, Menlo, Consolas, monospace;"><span style="color:#4e5058;">██████████</span> 0/1</div>
+                    <div class="embed-label" style="margin-top: 8px;">🌟 Bonus: join someone's group</div>
+                    <div class="embed-val" style="font-family: ui-monospace, Menlo, Consolas, monospace;"><span style="color:#4e5058;">██████████</span> 0/1</div>
+                    <div class="plays-box" style="margin-top: 10px;">🔥 Streak: 4 days · Best: 9 · Total: 21</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7. PREMIUM -->
+        <div class="command-row" data-aos="fade-right" data-aos-duration="1000">
+            <div class="command-text">
+                <div class="command-name">7. /premium</div>
+                <p class="command-desc" id="txt-cmd-premium-desc">Shows your Cosmo Premium status and lets you pick your profile card color. Premium gives you priority in search, an exclusive badge, direct Twitch / YouTube / Steam links in your bio and a custom card color.</p>
+            </div>
+            <div class="command-visual">
+                <div class="discord-embed" style="border-left-color: #8b5cf6;">
+                    <div class="embed-title">💎 Cosmo Premium</div>
+                    <div class="embed-val" style="margin-bottom: 8px;">Your Premium is active.</div>
+                    <div class="embed-label">Active until</div>
+                    <div class="embed-val" style="margin-bottom: 8px;">30.11.2026 18:00 UTC</div>
+                    <div class="embed-label">Benefits</div>
+                    <div class="embed-val" style="line-height: 1.7;">⭐ Priority in search<br>💎 Exclusive badge<br>🔗 Direct links in your bio<br>🎨 Custom card color</div>
+                </div>
+                <div class="set-btn">🎨 Change color</div>
+            </div>
+        </div>
+
+        <!-- 8. HELP -->
+        <div class="command-row reverse" data-aos="fade-left" data-aos-duration="1000">
+            <div class="command-text">
+                <div class="command-name">8. /help</div>
+                <p class="command-desc" id="txt-cmd-help-desc">Opens the full guide to Cosmo in your language. Works anywhere in Discord and is visible only to you.</p>
+            </div>
+            <div class="command-visual">
+                <div class="discord-embed" style="border-left-color: #5865F2;">
+                    <div class="embed-title">📖 How to use Cosmo</div>
+                    <div class="embed-val" style="line-height: 1.7; margin-bottom: 8px;"><b>1️⃣ Create your profile</b> — /register<br><b>2️⃣ Find people</b> — /search<br><b>3️⃣ Build a team</b> — /team<br><b>4️⃣ Voice room</b> — created automatically<br><b>5️⃣ Perks</b> — Premium, quests, giveaways</div>
+                </div>
+                <div class="modal-input" style="margin-top: 10px;">🌐 Language</div>
+            </div>
+        </div>
+
     </section>
 
     <footer>
@@ -296,6 +392,11 @@
                 searchDesc: "Next-generation global teammate matchmaking. Cosmo instantly matches players who share your active games. No spam — real users only. Browse profiles, hit 💖 Like, skip via 👎 Skip, and build your team in real time!",
                 setDesc: "Bot configuration menu. Allows you to instantly switch interface language preferences inside Discord.",
 
+
+                teamDesc: "Post a looking-for-group request or recruit a team: pick the game, number of spots and time. Players join with one button, and when the team is full Cosmo creates a private voice channel and invites everyone by DM. Available on servers where it has been enabled.",
+                questsDesc: "Your daily quests, streak and badges. Every day: like profiles, view profiles and make one social action, plus a bonus quest of the day. Keep your streak alive to earn the 🔥, 🏅, 👑 and ⭐ badges.",
+                cmdPremiumDesc: "Shows your Cosmo Premium status and lets you pick your profile card color. Premium gives you priority in search, an exclusive badge, direct Twitch / YouTube / Steam links in your bio and a custom card color.",
+                helpDesc: "Opens the full guide to Cosmo in your language. Works anywhere in Discord and is visible only to you.",
                 navPremium: "Premium",
                 navSupport: "Support",
                 premiumTitle: "Cosmo Premium",
@@ -335,6 +436,11 @@
                 searchDesc: "Глобальный поиск тиммейтов нового поколения. Cosmo мгновенно подберёт напарников, которые играют именно в твои игры. Никакого спама — только реальные игроки. Листай анкеты, ставь 💖 Like, пропускай через 👎 Skip и находи идеальную команду для катки в реальном времени!",
                 setDesc: "Управление конфигурацией бота. Позволяет моментально изменить языковые настройки интерфейса Cosmo под твои предпочтения.",
 
+
+                teamDesc: "Опубликуйте поиск группы или набор в команду: выберите игру, число мест и время. Игроки записываются одной кнопкой, а когда команда соберётся, Cosmo сам создаст закрытый голосовой канал и позовёт всех в личные сообщения. Доступна на серверах, где её подключили.",
+                questsDesc: "Ваши ежедневные задания, серия и значки. Каждый день нужно лайкнуть анкеты, просмотреть анкеты и сделать одно социальное действие, плюс бонусное задание дня. Не прерывайте серию и получайте значки 🔥, 🏅, 👑 и ⭐.",
+                cmdPremiumDesc: "Показывает статус Cosmo Premium и позволяет выбрать цвет вашей карточки. Premium даёт приоритет в поиске, эксклюзивный значок, прямые ссылки на Twitch, YouTube и Steam в описании и свой цвет карточки.",
+                helpDesc: "Открывает полную инструкцию по Cosmo на вашем языке. Работает где угодно в Discord и видна только вам.",
                 navPremium: "Premium",
                 navSupport: "Поддержать",
                 premiumTitle: "Cosmo Premium",
@@ -374,6 +480,11 @@
                 searchDesc: "Búsqueda global de compañeros de equipo de nueva generación. Cosmo encuentra al instante jugadores que juegan a tus mismos juegos. ¡Sin spam, solo usuarios reales!",
                 setDesc: "Menú de configuración del bot. Te permite cambiar al instante las preferencias de idioma de la interfaz en Discord.",
 
+
+                teamDesc: "Publica una búsqueda de grupo o recluta un equipo: elige el juego, las plazas y la hora. Los jugadores se apuntan con un botón y, cuando el equipo está completo, Cosmo crea un canal de voz privado y avisa a todos por mensaje directo. Disponible en los servidores donde se ha activado.",
+                questsDesc: "Tus misiones diarias, tu racha y tus insignias. Cada día: dar Like a perfiles, ver perfiles y hacer una acción social, más una misión extra del día. Mantén la racha y consigue las insignias 🔥, 🏅, 👑 y ⭐.",
+                cmdPremiumDesc: "Muestra tu estado de Cosmo Premium y te deja elegir el color de tu tarjeta. Premium da prioridad en la búsqueda, una insignia exclusiva, enlaces directos de Twitch, YouTube y Steam en tu bio y un color de tarjeta propio.",
+                helpDesc: "Abre la guía completa de Cosmo en tu idioma. Funciona en cualquier lugar de Discord y solo la ves tú.",
                 navPremium: "Premium",
                 navSupport: "Apoyar",
                 premiumTitle: "Cosmo Premium",
@@ -457,6 +568,10 @@
             document.getElementById('txt-cmd-prof-desc').innerText = t.profDesc;
             document.getElementById('txt-cmd-search-desc').innerText = t.searchDesc;
             document.getElementById('txt-cmd-set-desc').innerText = t.setDesc;
+            document.getElementById('txt-cmd-team-desc').innerText = t.teamDesc;
+            document.getElementById('txt-cmd-quests-desc').innerText = t.questsDesc;
+            document.getElementById('txt-cmd-premium-desc').innerText = t.cmdPremiumDesc;
+            document.getElementById('txt-cmd-help-desc').innerText = t.helpDesc;
 
             // Кнопки в навбаре
             document.getElementById('txt-nav-premium').innerText = t.navPremium;
