@@ -290,7 +290,7 @@
 
     <!-- PREMIUM MODAL -->
     <div id="premium-modal" class="modal-overlay hidden" onclick="closeModalOnOverlay(event, 'premium-modal')">
-        <div class="modal-box" data-aos="zoom-in" data-aos-duration="300">
+        <div class="modal-box">
             <button class="modal-close" onclick="closeModal('premium-modal')">✕</button>
 
             <div class="modal-box-header">
@@ -343,7 +343,7 @@
 
     <!-- SUPPORT / DONATE MODAL -->
     <div id="support-modal" class="modal-overlay hidden" onclick="closeModalOnOverlay(event, 'support-modal')">
-        <div class="modal-box" data-aos="zoom-in" data-aos-duration="300">
+        <div class="modal-box">
             <button class="modal-close" onclick="closeModal('support-modal')">✕</button>
 
             <div class="modal-box-header">
@@ -520,15 +520,51 @@
         }
 
         // --- МОДАЛЬНЫЕ ОКНА (Premium / Support) ---
+        const PREMIUM_HASH = '#premium';
+
+        // Меняем адрес без перезагрузки и без лишних записей в истории
+        function setUrlHash(hash) {
+            history.replaceState(null, '', window.location.pathname + window.location.search + hash);
+        }
+
         function openModal(modalId) {
-            document.getElementById(modalId).classList.remove('hidden');
+            const modal = document.getElementById(modalId);
+            if (!modal) return;
+            modal.classList.remove('hidden');
+            modal.scrollTop = 0;
             document.body.style.overflow = 'hidden';
+
+            if (modalId === 'premium-modal' && window.location.hash.toLowerCase() !== PREMIUM_HASH) {
+                setUrlHash(PREMIUM_HASH);
+            }
         }
 
         function closeModal(modalId) {
-            document.getElementById(modalId).classList.add('hidden');
-            document.body.style.overflow = '';
+            const modal = document.getElementById(modalId);
+            if (!modal) return;
+            modal.classList.add('hidden');
+
+            // Возвращаем прокрутку страницы, только если не осталось открытых окон
+            if (!document.querySelector('.modal-overlay:not(.hidden)')) {
+                document.body.style.overflow = '';
+            }
+
+            if (modalId === 'premium-modal' && window.location.hash.toLowerCase() === PREMIUM_HASH) {
+                setUrlHash('');
+            }
         }
+
+        // Открытие/закрытие окна при ручной смене адреса или кнопках «назад/вперёд»
+        function syncPremiumWithHash() {
+            const isPremiumHash = window.location.hash.toLowerCase() === PREMIUM_HASH;
+            const premiumOpen = !document.getElementById('premium-modal').classList.contains('hidden');
+            if (isPremiumHash && !premiumOpen) {
+                openModal('premium-modal');
+            } else if (!isPremiumHash && premiumOpen) {
+                closeModal('premium-modal');
+            }
+        }
+        window.addEventListener('hashchange', syncPremiumWithHash);
 
         // Закрытие по клику на затемнённый фон (но не по самому окну)
         function closeModalOnOverlay(event, modalId) {
@@ -713,6 +749,9 @@
             checkAuth();
             const savedLang = localStorage.getItem('cosmo_lang') || 'en';
             setLanguage(savedLang);
+
+            // Заход по ссылке /#premium — окно с тарифами открывается само
+            syncPremiumWithHash();
         };
     </script>
 </body>
